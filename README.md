@@ -7,7 +7,7 @@ This project sets up an automated CI/CD pipeline using GitHub Actions for a samp
 
 ### Tech Stack
 - **Node.js (Express)** - Sample web application
-- **Docker & DockerHub** - Containerization and image registry
+- **Docker & DockerHub** - Containerization and image registry ([munibbhanej/nodejs-demo-app](https://hub.docker.com/r/munibbhanej/nodejs-demo-app))
 - **GitHub Actions** - CI/CD automation (`.github/workflows/main.yml`)
 
 ### Pipeline Workflow
@@ -21,3 +21,14 @@ npm install
 npm test
 npm start
 ```
+
+### Screenshots
+
+#### 1. GitHub Actions CI/CD Pipeline
+![GitHub Actions Pipeline](screenshots/github-actions.png)
+
+#### 2. DockerHub Repository & Pushed Image Tags
+![DockerHub Image](screenshots/dockerhub-image.png)
+
+#### 3. Local Application Output (`http://localhost:3000`)
+![Local App Running](screenshots/local-app.png)
